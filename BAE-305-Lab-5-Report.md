@@ -17,6 +17,7 @@ To begin, three resistors were given and the actual value of each was recorded i
 For part 1 the circuit built using Figure 3 of the lab manual and the constructed circuit can be seen in Image 1 in Results. The ground (black probe) of the multimeter was connected to a wire attached to the negative terminal of the breadboard. Then with the switch on and with the switch off the voltage was read across different test points, all shown in the Figure 3 of the lab manual. Using the voltages measured, the voltage across different components were able to be calculated by taking the difference in voltage at their surrounding test points. Next, current was calculated through a green LED with the switch on and the switch off. This was done using Ohms Law and knowing the current through resistor 1 would be the same as the current though the LED since components in series will have the same current. Results for Part 1 can be seen in Tables 2, 3, and 4.
 
 For example, the voltage across R1 might be calculated using the following formula:
+
 $$
 R_1 = T_1 - T_2
 $$
@@ -25,7 +26,7 @@ Next, a transistor was added to the circuit. The schematic for this circuit can 
 
 Next, a potentiometer was added to the circuit. The schematic for this circuit can be seen in Figure 5 of the lab manual and the constructed circuit can be seen in Image 3 in Results. The potentiometer is able to increase or decrease the amount of resistance going through to the LED. Using this knowledge, the LED was able vary in brightness. For the data collected with this circuit, we took data with the LED as dim as possible, slightly brighter for Midpoint 1, slightly dimmer than the brightest possible for Midpoint 2, and as bright as possible. Similarly to the first two circuits, voltage was measured across different test points, seen in Figure 5 of the Lab Manual. Voltages across different components were calculated following the same procedure using surrounding test points. Lastly, currents were calculated for the LED, resistor 2, then using those to calculate gain. The same principles follow from the second circuit as to how current was calculated. Gain was calculated calling the LED to be Ic and resistor 2 to be Ib. 
 
-For part 2 of the lab a motor was then connected to the circuit.
+For part 2 of the lab a motor was then connected to the circuit. The schematic for this circuit can be seen in Figure 6 of the lab manual and the constructed circuit can be seen in Image 4 in Results. Similar to the test points for the LED, the motor had test points of as slow as possible, slightly faster for Midpoint 1, slightly slower than as fast as possible for Midpoint 2, and as fast as possible. The speed was similarly controlled using the potentiometer. Voltage was again measured at test points, shown in Figure 6 of the Lab Manual. Again, using surrounding test points, voltage was calculated at different components. Then current was calculated through the motor and resistor 2. Although the motor appears to be in parallel since there is the diode, current cannot pass through the "other side," so current though the motor can be calculated as if it was in series with resistor 1. Gain was calculated calling the motor to be Ic and resistor 2 to be Ib. 
 
 ## Results
 # Part 1 - LED Driving Circuits
@@ -206,5 +207,10 @@ _Image 4. Constructed circuit with Motor added._
 
 ## Discussion
 
+During part 1 of the lab, current through the LED does not change between circuits 1 and 2 because the resistance and voltage prior to the LED doe not change. 
+
+On circuit 2, the voltage drop across the transistor when the LED is on is 0.684V. This value is a about half of the saturation value of 1.2V, but is much larger than the voltage drop of 0.001V across the switch in circuit 1. Since the voltage is significantly less than the saturation value, we assume the transistor is not operating in the saturation region. If the voltage drop were closer to 1, we would think it is safer to assume in the saturation region.
+
+During part 2 of the lab the voltage drop across the transistor in the fastest setting is calculated to be 0.701V. This is slightly higher than the circuit that drove the LED, but it stays consistent to be about the assumed 0.7V. The current going through the motor was calculated to be 70.9mA. Compared to the LED, the motor has a lot more current going through it. The LED consistently had about 10mA going through it. If a switch can handle 200mA and 30V, considering is about 3x more than the current going through the motor, it should be safe to directly connect them.
 
 ## Conclusion
