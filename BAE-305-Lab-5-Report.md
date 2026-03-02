@@ -30,7 +30,7 @@ After we measured the values of the resistors, we built our circuit following th
 
 PUT IMAGE OF FIRST CIRCUIT HERE!!
 
-_Figure (): Completed circuit with a green LED.
+_Figure (): Completed circuit with a green LED._
 
 Using the DMM, we measured the voltages with the switch off and on at points T1, T2, T3, and T4 corresponding with the lab document. These values were recorded in Table 2 below. 
 
@@ -47,21 +47,15 @@ _Table 2: Measured voltage with switch off and on._
 Using the values in the table above we calculated the voltage across R1, LED1 , and S1 when the switch is off and on. This voltage was calculated using the measured voltage at the test points and these equations: 
 
 $$
-
 R_1 = T_1 - T_2
-
 $$
 
 $$
-
 LED_1 = T_2 - T_3
-
 $$
 
 $$
-
 S_1 = T_3 - T_4
-
 $$
 
 The results are displayed in Table 3 below.
@@ -77,16 +71,14 @@ _Table 3: Calculating the Voltage across._
 Following this calculation we also calcumated the current through the LED using this equation:
 
 $$
-
 I = V/R 
-
 $$
 
 Where the voltage is the calculated voltage drop across R1 and the resistance is the measured value of R1. 
 
 The results for these calculations are shown in Table 4 below.
 
-_Table 4: The current through the LED when the switch is off and on.
+_Table 4: The current through the LED when the switch is off and on._
 
 
 | Component | Current Through (switch off) (A)  | Current Through (switch on) (A) | 
@@ -97,7 +89,7 @@ Once these measurements were taken, we added a Transistor to the circuit followi
 
 INSERT IMAGE OF CIRCUIT 2!!
 
-_Figure () : Constructed circuit with Transistor added.
+_Figure () : Constructed circuit with Transistor added._
 
 With the transistor connected in the circuit, we then measured the voltage at test points T1, T2, T3, T4, T5, T6, and T7, following the points shown in the lab document. The results of this measurement are shown in Table 5 below.
 
@@ -116,27 +108,19 @@ _Table 5: Measured voltage on a circuit with an LED connected through a transist
 Once the voltage was measured, then the voltage drop across R1, LED 1, R2, and S1 were calculated using the following equations:
 
 $$
-
 R_1 = T_1 - T_2
-
 $$
 
 $$
-
 LED_1 = T_2 - T_3
-
 $$
 
 $$ 
-
 R_2 = T_5 - T_6
-
 $$
 
 $$
-
 S_1 = T_7 - T_6
-
 $$
 
 The results of this calculation are shown in Table 6 below.
@@ -153,14 +137,12 @@ _Table 6: Voltage drop across component calculation._
 Then we calculated the current through the LED and R2 with the switch off and on following this equation:
 
 $$
-
 I = V/R
- 
 $$
 
 For the LED the voltage was the calculated voltage for R1 and the resistance was the measured resistance of R1. For R2, the voltage was the voltage across R2 and the resistance of R2. The results are displayed in Table 7 below.
 
-_Table 7_
+_Table 7: The calculated current._
 
 | Component | Current Through (switch off) (A)  | Current Through (switch on) (A) | 
 | :--- |---| ---: |
