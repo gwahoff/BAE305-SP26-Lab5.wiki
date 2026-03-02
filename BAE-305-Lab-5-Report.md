@@ -173,10 +173,10 @@ _Image 3: Constructed circuit with potentiometer._
 
 Once the potentiometer was built, we took measurements of the voltage at points T2, T3, T5 (V_CE), and T6(V_BE) at different brightness levels using the DMM. The results from this measurement are shown in Table 8 below. 
 
-_Table 8: Measuring voltage when using potentiometer in a circuit with a Transistor and LED.
+_Table 8: Measuring voltage when using potentiometer in a circuit with a Transistor and LED._
 
 | Test Point | Voltage (Dim LED) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Bright LED) |
-| :--- | --- | --- | ---: |
+| :--- | --- | --- | --- | ---: |
 | T2 | 4.672  | 4.341 | 3.657 | 2.029 |
 | T3 (V_CE) | 2.781 | 2.413 | 1.693 | 0.014 |
 | T5 (V_BE)  | 0.553 | 0.571 | 0.590 | 0.677 |
@@ -199,6 +199,14 @@ R_2 = T_5 - T_6
 $$
 
 The results of these calculations are shown in Table 9 below. 
+
+| Component | Voltage Across (Dim LED) (V) | Voltage Across (Midpoint 1) (V) | Voltage Across (Midpoint 2) (V) | Voltage Across (Bright LED) (V) | 
+| :--- |---|---| ---: |
+| R1 |  0.317 | 0.647 | 1.331 | 2.881 |
+| LED 1 (Green) | 1.891 | 1.928 | 1.964 | 2.015 |
+| R2 | 0.033 | 0.026 | 0.049 | 0.068 |
+
+Then we calculated the current through R2 and the Gain using the following equations: 
 
 
 ![5a489764-5245-4e13-871e-733939a8fd77](https://github.com/user-attachments/assets/46d2125f-9da1-45d6-b271-6dc3f354b5e7)
