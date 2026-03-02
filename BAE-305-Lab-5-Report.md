@@ -200,6 +200,8 @@ $$
 
 The results of these calculations are shown in Table 9 below. 
 
+_Table 9: Calculated voltage across an LED._
+
 | Component | Voltage Across (Dim LED) (V) | Voltage Across (Midpoint 1) (V) | Voltage Across (Midpoint 2) (V) | Voltage Across (Bright LED) (V) | 
 | :--- |---|---| ---: |
 | R1 |  0.317 | 0.647 | 1.331 | 2.881 |
@@ -208,10 +210,34 @@ The results of these calculations are shown in Table 9 below.
 
 Then we calculated the current through R2 and the Gain using the following equations: 
 
+$$
+I = V/R
+$$
+
+V is the calculated voltage drop and R is the measured voltage of the resistor.
+
+$$
+Gain = Ic/Ib
+$$
+Ic is the current of the LED and Ib is the measured resistance of the resistor.
+
+The results of this calculation are in table 10 below.
+
+_Table 10: Current calculations for an LED with varying brightness._
+
+| Component | Voltage Across (Dim LED) (mA) | Voltage Across (Midpoint 1) (mA) | Voltage Across (Midpoint 2) (mA) | Voltage Across (Bright LED) (mA) | 
+| :--- |---|---| ---: |
+| LED 1 (Green) | 7.04 | 7.178 | 7.312 | 7.5 |
+| R2 | 33.67 | 26.53 | 50.00 | 69.39 |
+| Gain (Ic/Ib) (Unitless) | 0.209 | 0.271 | 0.146 | 0.108 |
+
+Finally, we attached a motor to our circuit following Figure 6 in the lab document. The constructed circuit is shown in Image 4 below. 
 
 ![5a489764-5245-4e13-871e-733939a8fd77](https://github.com/user-attachments/assets/46d2125f-9da1-45d6-b271-6dc3f354b5e7)
 
 _Image 4. Constructed circuit with Motor added._
+
+
 
 ## Discussion
 
