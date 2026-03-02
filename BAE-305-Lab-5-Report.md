@@ -14,6 +14,8 @@ Through out the lab we took voltage measurements across each resistor, diode, LE
 
 For part 1 the circuit built using Figure 3 of the lab manual can be shown in image 1.
 
+![07640154-07ce-480a-9a76-5c422ca7575c](https://github.com/user-attachments/assets/67145dd0-9653-4e0d-8c58-8ce29e5d9bd5)
+
 ## Results
 # Part 1 - LED Driving Circuits
 
