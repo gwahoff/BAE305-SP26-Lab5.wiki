@@ -8,13 +8,24 @@ Date: 3/2/26
 ## Introduction
 In this lab we learned about transistors and diodes and their function in an electric circuit. This was done by using an LED, a TIP 31C transistor, a potentiometer and a motor built in four different circuits. The goal of this lab was to learn how the transistors and switches function in different applications. 
 
-Through out the lab we took voltage measurements across each resistor, diode, LED, transistor, and motor where applicable. After this we hand calculated the voltage drop and the current going through across each point. From this data, we compared our results and found how a transistor functions when in a circuit with a switch, motor, and potentiometer.
+Through out the lab we took voltage measurements across each resistor, diode, LED, transistor, and motor where applicable. After this we hand calculated the voltage drop and the current going through across each point. From this data, we compared our results and found how a transistor functions when in a circuit with a switch, motor, and potentiometer. 
 
 ## Methods/ Tests
 
-For part 1 the circuit built using Figure 3 of the lab manual can be shown in image 1.
+To begin, three resistors were given and the actual value of each was recorded in Table 1. 
 
-![07640154-07ce-480a-9a76-5c422ca7575c](https://github.com/user-attachments/assets/67145dd0-9653-4e0d-8c58-8ce29e5d9bd5)
+For part 1 the circuit built using Figure 3 of the lab manual and the constructed circuit can be seen in Image 1 in Results. The ground (black probe) of the multimeter was connected to a wire attached to the negative terminal of the breadboard. Then with the switch on and with the switch off the voltage was read across different test points, all shown in the Figure 3 of the lab manual. Using the voltages measured, the voltage across different components were able to be calculated by taking the difference in voltage at their surrounding test points. Next, current was calculated through a green LED with the switch on and the switch off. This was done using Ohms Law and knowing the current through resistor 1 would be the same as the current though the LED since components in series will have the same current. Results for Part 1 can be seen in Tables 2, 3, and 4.
+
+For example, the voltage across R1 might be calculated using the following formula:
+$$
+R_1 = T_1 - T_2
+$$
+
+Next, a transistor was added to the circuit. The schematic for this circuit can be seen in Figure 4 of the lab manual and the constructed circuit can be seen in Image 2 in Results. A similar process was followed with this circuit as followed for the first circuit. Voltages were measured across different test points, shown in Figure 4 of the lab manual. Then, voltages and current across components were calculated. Calculating voltages across components followed the same procedure of taking the difference between its surrounding test points. Current of the green LED was calculated the same was as circuit one. Current through resistor 2 was calculated using Ohms Law, we now knew the voltage across the resistor and the actual resistance. Voltage and current were measured and calculated with both the switch on and the switch off. 
+
+Next, a potentiometer was added to the circuit. The schematic for this circuit can be seen in Figure 5 of the lab manual and the constructed circuit can be seen in Image 3 in Results. The potentiometer is able to increase or decrease the amount of resistance going through to the LED. Using this knowledge, the LED was able vary in brightness. For the data collected with this circuit, we took data with the LED as dim as possible, slightly brighter for Midpoint 1, slightly dimmer than the brightest possible for Midpoint 2, and as bright as possible. Similarly to the first two circuits, voltage was measured across different test points, seen in Figure 5 of the Lab Manual. Voltages across different components were calculated following the same procedure using surrounding test points. Lastly, currents were calculated for the LED, resistor 2, then using those to calculate gain. The same principles follow from the second circuit as to how current was calculated. Gain was calculated calling the LED to be Ic and resistor 2 to be Ib. 
+
+For part 2 of the lab a motor was then connected to the circuit.
 
 ## Results
 # Part 1 - LED Driving Circuits
@@ -29,11 +40,11 @@ _Table 1: Resistor values measured with a DMM._
 | 1k | 0.980 | 
 | 2.2 | 2.2 | 
 
-After we measured the values of the resistors, we built our circuit following the schematic provided in the lab document. Our constructed circuit is shown in Figure () below. 
+After we measured the values of the resistors, we built our circuit following the schematic provided in the lab document. Our constructed circuit is shown in Image 1 below. 
 
-PUT IMAGE OF FIRST CIRCUIT HERE!!
+![07640154-07ce-480a-9a76-5c422ca7575c](https://github.com/user-attachments/assets/67145dd0-9653-4e0d-8c58-8ce29e5d9bd5)
 
-_Figure (): Completed circuit with a green LED._
+_Image 1. Completed circuit with a green LED._
 
 Using the DMM, we measured the voltages with the switch off and on at points T1, T2, T3, and T4 corresponding with the lab document. These values were recorded in Table 2 below. 
 
@@ -71,7 +82,7 @@ _Table 3: Calculating the Voltage across._
 | LED 1 (Green) | 1.505 | 2.018 |
 | S1 | 3.495 | 0.001 |
 
-Following this calculation we also calcumated the current through the LED using this equation:
+Following this calculation we also calculated the current through the LED using this equation:
 
 $$
 I = V/R 
@@ -88,11 +99,11 @@ _Table 4: The current through the LED when the switch is off and on._
 | :--- |---| ---: |
 | LED 1 (Green) | 7 micro | 0.01112 |
 
-Once these measurements were taken, we added a Transistor to the circuit following Figure 4 in our given lab document. The completed circuit is shown in Figure () below. 
+Once these measurements were taken, we added a Transistor to the circuit following Figure 4 in our given lab document. The completed circuit is shown in Image 2 below. 
 
-INSERT IMAGE OF CIRCUIT 2!!
+![da7acea5-9186-4eda-a453-77f2c520588f](https://github.com/user-attachments/assets/a0a5f560-83d9-46cf-b820-e52e19c63627)
 
-_Figure () : Constructed circuit with Transistor added._
+_Image 2. Constructed circuit with Transistor added._
 
 With the transistor connected in the circuit, we then measured the voltage at test points T1, T2, T3, T4, T5, T6, and T7, following the points shown in the lab document. The results of this measurement are shown in Table 5 below.
 
@@ -152,11 +163,11 @@ _Table 7: The calculated current._
 | LED 1 (Green) | 7.45 micro | 0.011 |
 | R2 | 0A | 4.390 A |
 
-In the next part of this lab, we added a potentiometer following the circuit in the lab document provided. The fully constructed circuit is shown in Figure () below.
+In the next part of this lab, we added a potentiometer following the circuit in the lab document provided. The fully constructed circuit is shown in Image 3 below.
 
-INSERT CIRCUIT # W/ POTENTIOMETER BELOW!!
+![dba18489-2701-4162-a779-56b4b667acac](https://github.com/user-attachments/assets/3aca2ff1-7e8e-4f56-ae10-c947f5b20dee)
 
-_Figure (): Constructed circuit with potentiometer._
+_Image 3: Constructed circuit with potentiometer._
 
 
 Once the potentiometer was built, we took measurements of the voltage at points T2, T3, T5 (V_CE), and T6(V_BE) at different brightness levels using the DMM. The results from this measurement are shown in Table 8 below. 
@@ -187,6 +198,11 @@ R_2 = T_5 - T_6
 $$
 
 The results of these calculations are shown in Table 9 below. 
+
+
+![5a489764-5245-4e13-871e-733939a8fd77](https://github.com/user-attachments/assets/46d2125f-9da1-45d6-b271-6dc3f354b5e7)
+
+_Image 4. Constructed circuit with Motor added._
 
 ## Discussion
 
