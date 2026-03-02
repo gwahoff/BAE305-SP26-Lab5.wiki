@@ -12,6 +12,7 @@ Through out the lab we took voltage measurements across each resistor, diode, LE
 
 ## Methods/ Tests
 
+For part 1 the circuit built using Figure 3 of the lab manual can be shown in image 1.
 
 ## Results
 # Part 1 - LED Driving Circuits
@@ -161,11 +162,11 @@ Once the potentiometer was built, we took measurements of the voltage at points 
 _Table 8: Measuring voltage when using potentiometer in a circuit with a Transistor and LED.
 
 | Test Point | Voltage (Dim LED) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Bright LED) |
-| :--- |---| --- | ---: |
-|T2 | 4.672  | 4.341 | 3.657 | 2.029 |
-|T3 (V_CE) | 2.781 | 2.413 | 1.693 | 0.014 |
-|T5 (V_BE)  | 0.553 | 0.571 | 0.590 | 0.677|
-|T6 | 0.566 | 0.597 | 0.639 | 0.609 |
+| :--- | --- | --- | ---: |
+| T2 | 4.672  | 4.341 | 3.657 | 2.029 |
+| T3 (V_CE) | 2.781 | 2.413 | 1.693 | 0.014 |
+| T5 (V_BE)  | 0.553 | 0.571 | 0.590 | 0.677 |
+| T6 | 0.566 | 0.597 | 0.639 | 0.609 |
 
 The results of this table show how the voltage changes when the LED changes brightness.
 
