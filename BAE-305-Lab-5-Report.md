@@ -149,7 +149,41 @@ _Table 7: The calculated current._
 | LED 1 (Green) | 7.45 micro | 0.011 |
 | R2 | 0A | 4.390 A |
 
-We attached a Potentiometer next. 
+In the next part of this lab, we added a potentiometer following the circuit in the lab document provided. The fully constructed circuit is shown in Figure () below.
+
+INSERT CIRCUIT # W/ POTENTIOMETER BELOW!!
+
+_Figure (): Constructed circuit with potentiometer._
+
+
+Once the potentiometer was built, we took measurements of the voltage at points T2, T3, T5 (V_CE), and T6(V_BE) at different brightness levels using the DMM. The results from this measurement are shown in Table 8 below. 
+
+_Table 8: Measuring voltage when using potentiometer in a circuit with a Transistor and LED.
+
+| Test Point | Voltage (Dim LED) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Bright LED) |
+| :--- |---| --- | ---: |
+|T2 | 4.672  | 4.341 | 3.657 | 2.029 |
+|T3 (V_CE) | 2.781 | 2.413 | 1.693 | 0.014 |
+|T5 (V_BE)  | 0.553 | 0.571 | 0.590 | 0.677|
+|T6 | 0.566 | 0.597 | 0.639 | 0.609 |
+
+The results of this table show how the voltage changes when the LED changes brightness.
+
+With the results above, the voltage across R1, LED1, and R2 were calculated using these equations:
+
+$$
+R_1 = T_1 - T_2
+$$
+
+$$
+LED_1 = T_2 - T_3
+$$
+
+$$
+R_2 = T_5 - T_6
+$$
+
+The results of these calculations are shown in Table 9 below. 
 
 ## Discussion
 
