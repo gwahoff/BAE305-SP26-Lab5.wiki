@@ -226,7 +226,7 @@ The results of this calculation are in table 10 below.
 _Table 10: Current calculations for an LED with varying brightness._
 
 | Component | Voltage Across (Dim LED) (mA) | Voltage Across (Midpoint 1) (mA) | Voltage Across (Midpoint 2) (mA) | Voltage Across (Bright LED) (mA) | 
-| :--- |---|---| ---: |
+| :--- |---|---| --- | ---: |
 | LED 1 (Green) | 7.04 | 7.178 | 7.312 | 7.5 |
 | R2 | 33.67 | 26.53 | 50.00 | 69.39 |
 | Gain (Ic/Ib) (Unitless) | 0.209 | 0.271 | 0.146 | 0.108 |
