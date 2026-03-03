@@ -256,24 +256,32 @@ _Table 10: Current and gain calculations for an LED with varying brightness._
 | R2 | 33.67 | 26.53 | 50.00 | 69.39 |
 | Gain (Ic/Ib) (Unitless) | 0.209 | 0.271 | 0.146 | 0.108 |
 
+
+
 The following graphs shows the comparison of the current through the LED, the current R2, gain, and VCE vs Vt6.
 
 
+<img width="726" height="440" alt="image" src="https://github.com/user-attachments/assets/977f91b4-3180-4314-a40d-18e3a5b3f097" />
 
 _Graph 1. LED Ib vs Vt6_
 
 
+<img width="734" height="442" alt="image" src="https://github.com/user-attachments/assets/3b17e971-2d6c-45d3-9af4-88d5fa4e98cb" />
+
 _Graph 2. LED Ic vs Vt6_
 
 
+<img width="730" height="439" alt="image" src="https://github.com/user-attachments/assets/bb5e35a4-1801-444e-a564-a47011c5b0eb" />
+
 _Graph 3. LED Gain vs Vt6_
 
+
+<img width="728" height="440" alt="image" src="https://github.com/user-attachments/assets/b0d3a977-95eb-414e-a0ee-4a33ed4506cb" />
 
 _Graph 4. LED VCE vs Vt6_
 
 
 <img width="1920" height="1195" alt="image" src="https://github.com/user-attachments/assets/3ae5e340-7b2b-4fa6-aedb-7bc5cc5c29ef" />
-
 
 _Image 9. Current and gain calculations for an LED with varying brightness._
 
@@ -354,17 +362,25 @@ _Table 13:  Current and gain calculations for a motor with varying speeds._
 The following graphs shows the comparison of the current through the motor, the current R2, gain, and VCE vs Vt6.
 
 
+<img width="728" height="443" alt="image" src="https://github.com/user-attachments/assets/df5b16eb-aaaa-46e0-bacc-eddf58378c29" />
 
 _Graph 5. Motor Ib vs Vt6_
 
 
+<img width="734" height="444" alt="image" src="https://github.com/user-attachments/assets/1602a45b-f6ec-4d6a-8252-e978e81aa900" />
+
 _Graph 6. Motor Ic vs Vt6_
 
+
+<img width="727" height="441" alt="image" src="https://github.com/user-attachments/assets/385d1f06-43a3-4863-9e87-db248d63f335" />
 
 _Graph 7. Motor Gain vs Vt6_
 
 
+<img width="732" height="442" alt="image" src="https://github.com/user-attachments/assets/ad285ae4-442f-420b-a1d1-4b1ba1ac3906" />
+
 _Graph 8. Motor VCE vs Vt6_
+
 
 <img width="1261" height="1266" alt="image" src="https://github.com/user-attachments/assets/37f3c4f2-dfc1-4056-a429-fd0a04a44b86" />
 
