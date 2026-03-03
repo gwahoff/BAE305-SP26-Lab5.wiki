@@ -83,6 +83,10 @@ _Table 3: Calculating the Voltage across._
 | LED 1 (Green) | 1.505 | 2.018 |
 | S1 | 3.495 | 0.001 |
 
+<img width="1391" height="1175" alt="image" src="https://github.com/user-attachments/assets/d4592d2b-cc25-447c-b773-1d061deb54a3" />
+
+_Image 2: Calculated voltage across switch off and on._
+
 Following this calculation we also calculated the current through the LED using this equation:
 
 $$
@@ -100,11 +104,15 @@ _Table 4: The current through the LED when the switch is off and on._
 | :--- |---| ---: |
 | LED 1 (Green) | 7 micro | 0.01112 |
 
-Once these measurements were taken, we added a Transistor to the circuit following Figure 4 in our given lab document. The completed circuit is shown in Image 2 below. 
+<img width="1506" height="782" alt="image" src="https://github.com/user-attachments/assets/876ae7e5-e9f6-4749-93d9-8f985464074a" />
+
+_Image 3: Current calculated through an LED with switch off and on._
+
+Once these measurements were taken, we added a Transistor to the circuit following Figure 4 in our given lab document. The completed circuit is shown in Image 4 below. 
 
 ![da7acea5-9186-4eda-a453-77f2c520588f](https://github.com/user-attachments/assets/a0a5f560-83d9-46cf-b820-e52e19c63627)
 
-_Image 2. Constructed circuit with Transistor added._
+_Image 4: Constructed circuit with Transistor added._
 
 With the transistor connected in the circuit, we then measured the voltage at test points T1, T2, T3, T4, T5, T6, and T7, following the points shown in the lab document. The results of this measurement are shown in Table 5 below.
 
@@ -149,6 +157,12 @@ _Table 6: Voltage drop across component calculation._
 | R2 | 0 | 4.302 |
 | S1 | 4.987 | 0 |
 
+<img width="1920" height="488" alt="image" src="https://github.com/user-attachments/assets/8b203edb-ae1d-42d7-bfb3-c30df2a16a8a" />
+
+
+_Image 5: Voltage calculations for LED with switch off and on._
+
+
 Then we calculated the current through the LED and R2 with the switch off and on following this equation:
 
 $$
@@ -164,11 +178,15 @@ _Table 7: The calculated current._
 | LED 1 (Green) | 7.45 micro | 0.011 |
 | R2 | 0A | 4.390 A |
 
-In the next part of this lab, we added a potentiometer following the circuit in the lab document provided. The fully constructed circuit is shown in Image 3 below.
+<img width="1410" height="884" alt="image" src="https://github.com/user-attachments/assets/489dd161-59a3-4a33-9b96-7b2aabea9759" />
+
+_Image 6: Current calculations for an LED with the switch off and on._
+
+In the next part of this lab, we added a potentiometer following the circuit in the lab document provided. The fully constructed circuit is shown in Image 7 below.
 
 ![dba18489-2701-4162-a779-56b4b667acac](https://github.com/user-attachments/assets/3aca2ff1-7e8e-4f56-ae10-c947f5b20dee)
 
-_Image 3: Constructed circuit with potentiometer._
+_Image 7: Constructed circuit with potentiometer._
 
 
 Once the potentiometer was built, we took measurements of the voltage at points T2, T3, T5 (V_CE), and T6(V_BE) at different brightness levels using the DMM. The results from this measurement are shown in Table 8 below. 
@@ -203,10 +221,14 @@ The results of these calculations are shown in Table 9 below.
 _Table 9: Calculated voltage across an LED._
 
 | Component | Voltage Across (Dim LED) (V) | Voltage Across (Midpoint 1) (V) | Voltage Across (Midpoint 2) (V) | Voltage Across (Bright LED) (V) | 
-| :--- |---|---| ---: |
+| :--- |---|---|---| ---: |
 | R1 |  0.317 | 0.647 | 1.331 | 2.881 |
 | LED 1 (Green) | 1.891 | 1.928 | 1.964 | 2.015 |
 | R2 | 0.033 | 0.026 | 0.049 | 0.068 |
+
+<img width="850" height="1408" alt="image" src="https://github.com/user-attachments/assets/cbe7487c-744e-41dd-845c-db0525a6cd50" />
+
+_Image 8: Voltage calculations for LED with varying brightness._
 
 Then we calculated the current through R2 and the Gain using the following equations: 
 
@@ -223,7 +245,7 @@ Ic is the current of the LED and Ib is the measured resistance of the resistor.
 
 The results of this calculation are in table 10 below.
 
-_Table 10: Current calculations for an LED with varying brightness._
+_Table 10: Current and gain calculations for an LED with varying brightness._
 
 | Component | Voltage Across (Dim LED) (mA) | Voltage Across (Midpoint 1) (mA) | Voltage Across (Midpoint 2) (mA) | Voltage Across (Bright LED) (mA) | 
 | :--- |---|---| --- | ---: |
@@ -231,14 +253,87 @@ _Table 10: Current calculations for an LED with varying brightness._
 | R2 | 33.67 | 26.53 | 50.00 | 69.39 |
 | Gain (Ic/Ib) (Unitless) | 0.209 | 0.271 | 0.146 | 0.108 |
 
-Finally, we attached a motor to our circuit following Figure 6 in the lab document. The constructed circuit is shown in Image 4 below. 
+
+<img width="1920" height="1195" alt="image" src="https://github.com/user-attachments/assets/3ae5e340-7b2b-4fa6-aedb-7bc5cc5c29ef" />
+
+
+_Image 9: Current and gain calculations for an LED with varying brightness._
+
+
+Finally, we attached a motor to our circuit following Figure 6 in the lab document. The constructed circuit is shown in Image 10 below. 
 
 ![5a489764-5245-4e13-871e-733939a8fd77](https://github.com/user-attachments/assets/46d2125f-9da1-45d6-b271-6dc3f354b5e7)
 
-_Image 4. Constructed circuit with Motor added._
+_Image 10. Constructed circuit with Motor added._
+
+Once the motor was added, we took measurements of the voltage at points  T2, T3 (Vce), T5(Vbe), and T6. For our fast motor measurement, the T6 value is a little strange bevause we have the ground in a different location. These values are shown in Table 11 below.
+
+_Table 11: Voltage measurements for motor._
+
+| Test Point | Voltage (Slow Motor) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Fast Motor) |
+| :--- | --- | --- | --- | ---: |
+| T2 | 4.875  | 4.850 | 4.842| 4.830 |
+| T3 (V_CE) | 2.547 | 0.915 | 0.310 | 0.063 |
+| T5 (V_BE)  | 0.648 | 0.654 | 0.661 | 0.701 |
+| T6 | 1.038 | 1.113 | 1.221 | 4.984 |
 
 
+After taking these measurements, the voltage across R1, M1, and R2 were calculated using the following equations. Work is shown in Image ().
 
+$$
+R_1 = T_1 - T_2
+$$
+
+$$
+LED_1 = T_2 - T_3
+$$
+
+$$
+R_2 = T_5 - T_6
+$$
+
+The results of these calculations are shown in the Table 12 below.
+
+_Table 12: Calculating the voltage across with Motor._
+
+
+| Component | Voltage Across (Slow Motor) (V) | Voltage Across (Midpoint 1) (V) | Voltage Across (Midpoint 2) (V) | Voltage Across (Fast Motor) (V) | 
+| :--- |---|---| --- | ---: |
+| R1 | 0.114 | 0.138 | 0.145 | 0.156 |
+| M1| 2.328 | 3.935 | 4.532 | 4.767 |
+| R2 | 0.390 | 0.459 | 0.560 | 4.283 |
+
+<img width="1602" height="806" alt="image" src="https://github.com/user-attachments/assets/af2da4b5-4b0c-4166-bbe8-89b7188f2f9a" />
+
+_Image 11:Voltage calculations for motor at varying speeds._
+
+
+After those values were calculated, they were used to calculate the current through M1 and R2 and the gain using the following equations:
+
+$$
+I = V/R
+$$
+V is the calculated voltage drop and R is the measured voltage of the resistor.
+
+$$
+Gain = Ic/Ib
+$$
+Ic is the current of the Motor and Ib is the measured resistance of the resistor.
+
+The results of these calculations are shown in Table 13 below.
+
+_Table 13:  Current and gain calculations for a motor with varying speeds._
+
+| Component | Voltage Across (Slow Motor) (A) | Voltage Across (Midpoint 1) (A) | Voltage Across (Midpoint 2) (A) | Voltage Across (Fast Motor) (A) | 
+| :--- |---|---| --- | ---: |
+| M1  | 1.058 | 1.789 | 2.06 | 2.167 |
+| R2 | 0.398 | 0.468 | 0.571 | 4.37|
+| Gain (Ic/Ib) (Unitless) | 2.658 | 3.82 | 3.607 | 0.496 |
+
+<img width="1261" height="1266" alt="image" src="https://github.com/user-attachments/assets/37f3c4f2-dfc1-4056-a429-fd0a04a44b86" />
+
+_Image 12: Current and gain for a motor with varying speeds calculations._
+ 
 ## Discussion
 
 During part 1 of the lab, current through the LED does not change between circuits 1 and 2 because the resistance and voltage prior to the LED doe not change. 
@@ -248,3 +343,7 @@ On circuit 2, the voltage drop across the transistor when the LED is on is 0.684
 During part 2 of the lab the voltage drop across the transistor in the fastest setting is calculated to be 0.701V. This is slightly higher than the circuit that drove the LED, but it stays consistent to be about the assumed 0.7V. The current going through the motor was calculated to be 70.9mA. Compared to the LED, the motor has a lot more current going through it. The LED consistently had about 10mA going through it. If a switch can handle 200mA and 30V, considering is about 3x more than the current going through the motor, it should be safe to directly connect them.
 
 ## Conclusion
+
+During this lab, the most important thing we learned was how a transistor functioned within a circuit. A transistor has three parts to it, a collector, a base, and an emittor. All three components contribute to its function in the circuit. We measured the voltage at each part of the transistor which showed us how each part functions in real life. We also learned how a potentiometer can work for different components like an LED and a motor. 
+
+We ran into an issue with the last part of the lab when we set the fast motor. We connected the ground in the wrong place which resulted in a high value in the measurement at T6, resulting in the data to be misleading. In the future, we will make sure our circuit is correct before measuring. 
