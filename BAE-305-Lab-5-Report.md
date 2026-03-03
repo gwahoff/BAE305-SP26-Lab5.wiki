@@ -256,11 +256,26 @@ _Table 10: Current and gain calculations for an LED with varying brightness._
 | R2 | 33.67 | 26.53 | 50.00 | 69.39 |
 | Gain (Ic/Ib) (Unitless) | 0.209 | 0.271 | 0.146 | 0.108 |
 
+The following graphs shows the comparison of the current through the LED, the current R2, gain, and VCE vs Vt6.
+
+
+
+_Graph 1. LED Ib vs Vt6_
+
+
+_Graph 2. LED Ic vs Vt6_
+
+
+_Graph 3. LED Gain vs Vt6_
+
+
+_Graph 4. LED VCE vs Vt6_
+
 
 <img width="1920" height="1195" alt="image" src="https://github.com/user-attachments/assets/3ae5e340-7b2b-4fa6-aedb-7bc5cc5c29ef" />
 
 
-_Image 9: Current and gain calculations for an LED with varying brightness._
+_Image 9. Current and gain calculations for an LED with varying brightness._
 
 
 Finally, we attached a motor to our circuit following Figure 6 in the lab document. The constructed circuit is shown in Image 10 below. 
@@ -334,6 +349,22 @@ _Table 13:  Current and gain calculations for a motor with varying speeds._
 | M1  | 1.058 | 1.789 | 2.06 | 2.167 |
 | R2 | 0.398 | 0.468 | 0.571 | 4.37|
 | Gain (Ic/Ib) (Unitless) | 2.658 | 3.82 | 3.607 | 0.496 |
+
+
+The following graphs shows the comparison of the current through the motor, the current R2, gain, and VCE vs Vt6.
+
+
+
+_Graph 5. Motor Ib vs Vt6_
+
+
+_Graph 6. Motor Ic vs Vt6_
+
+
+_Graph 7. Motor Gain vs Vt6_
+
+
+_Graph 8. Motor VCE vs Vt6_
 
 <img width="1261" height="1266" alt="image" src="https://github.com/user-attachments/assets/37f3c4f2-dfc1-4056-a429-fd0a04a44b86" />
 
