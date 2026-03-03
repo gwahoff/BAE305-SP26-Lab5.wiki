@@ -243,6 +243,7 @@ V is the calculated voltage drop and R is the measured voltage of the resistor.
 $$
 Gain = Ic/Ib
 $$
+
 Ic is the current of the LED and Ib is the measured resistance of the resistor.
 
 The results of this calculation are in table 10 below.
@@ -315,11 +316,13 @@ After those values were calculated, they were used to calculate the current thro
 $$
 I = V/R
 $$
+
 V is the calculated voltage drop and R is the measured voltage of the resistor.
 
 $$
 Gain = Ic/Ib
 $$
+
 Ic is the current of the Motor and Ib is the measured resistance of the resistor.
 
 The results of these calculations are shown in Table 13 below.
