@@ -224,9 +224,11 @@ _Table 9: Calculated voltage across an LED._
 | :--- |---|---|---| ---: |
 | R1 |  0.317 | 0.647 | 1.331 | 2.881 |
 | LED 1 (Green) | 1.891 | 1.928 | 1.964 | 2.015 |
-| R2 | 0.033 | 0.026 | 0.049 | 0.068 |
+| R2 | 0.013 | 0.026 | 0.049 | 0.068 |
 
-<img width="850" height="1408" alt="image" src="https://github.com/user-attachments/assets/cbe7487c-744e-41dd-845c-db0525a6cd50" />
+
+<img width="823" height="1293" alt="image" src="https://github.com/user-attachments/assets/11497a9c-5096-4e2b-89a4-05b8a33dd357" />
+
 
 _Image 8: Voltage calculations for LED with varying brightness._
 
